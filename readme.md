@@ -1,4 +1,4 @@
-# servo_dymo_ws
+# ros2_ws_template
 
 ## depend
 
