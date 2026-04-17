@@ -8,8 +8,14 @@
 ## build
 
 ```
-vcs import < build.repos
+vcs import < dev.repos
 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+```
+
+or
+
+```
+colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release --packages-up-to <package1_name> <package2_name>
 ```
 
 ## run
